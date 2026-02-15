@@ -1,54 +1,28 @@
-23:32:41.757 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-23:33:07.443 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Selenium-WorkSpace\OpenCartProject26\grid-docker.xml
-
-23:33:11.814 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-23:33:12.076 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-23:33:13.001 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-23:33:13.008 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-23:33:15.245 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-23:34:36.953 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Selenium-WorkSpace\OpenCartProject26\grid-docker.xml
-
-23:35:15.141 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Selenium-WorkSpace\OpenCartProject26\grid-docker.xml
-
-23:36:03.240 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-02-15 18:26:41 INFO  Utils:112 - [TestNG] Running:
   C:\Selenium-WorkSpace\OpenCartProject26\master.xml
 
-23:37:25.157 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-02-15 18:26:52 INFO  TC001_AccountRegisterTest:19 - ****starting TC001_AccountRegisterTest***
+2026-02-15 18:26:53 INFO  TC001_AccountRegisterTest:23 - clicked myaccount
+2026-02-15 18:26:53 INFO  TC001_AccountRegisterTest:25 - clicked register
+2026-02-15 18:26:53 INFO  TC001_AccountRegisterTest:30 - providing customer details
+2026-02-15 18:26:56 INFO  TC001_AccountRegisterTest:44 - verfing expected message
+2026-02-15 18:28:20 INFO  Utils:112 - [TestNG] Running:
   C:\Selenium-WorkSpace\OpenCartProject26\master.xml
 
-23:37:30.138 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-23:37:30.391 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-23:37:31.277 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-23:37:31.284 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-23:37:35.229 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-14:23:15.224 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-14:23:15.541 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-14:23:16.535 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-14:23:16.544 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-14:23:19.896 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-14:23:42.160 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-14:23:42.475 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-14:23:43.241 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-14:23:43.247 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-14:23:46.003 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-14:24:15.981 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-02-15 18:28:24 INFO  TC001_AccountRegisterTest:19 - ****starting TC001_AccountRegisterTest***
+2026-02-15 18:28:25 INFO  TC001_AccountRegisterTest:23 - clicked myaccount
+2026-02-15 18:28:25 INFO  TC001_AccountRegisterTest:25 - clicked register
+2026-02-15 18:28:25 INFO  TC001_AccountRegisterTest:30 - providing customer details
+2026-02-15 18:28:28 INFO  TC001_AccountRegisterTest:44 - verfing expected message
+2026-02-15 18:28:32 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-02-15 18:28:34 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-02-15 18:33:47 INFO  Utils:112 - [TestNG] Running:
   C:\Selenium-WorkSpace\OpenCartProject26\master.xml
 
-14:24:20.199 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-14:24:20.523 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-14:24:21.454 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-14:24:21.463 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-14:24:24.207 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-14:45:42.546 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-14:45:42.899 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-14:45:43.678 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-14:45:43.685 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-14:45:47.051 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
-15:02:58.636 [main] INFO  testCases.TC001_AccountRegisterTest - ****starting TC001_AccountRegisterTest***
-15:02:58.773 [main] INFO  testCases.TC001_AccountRegisterTest - clicked myaccount
-15:03:04.319 [main] INFO  testCases.TC001_AccountRegisterTest - clicked register
-15:03:04.322 [main] INFO  testCases.TC001_AccountRegisterTest - providing customer details
-15:03:06.112 [main] INFO  testCases.TC001_AccountRegisterTest - verfing expected message
+2026-02-15 18:33:51 INFO  TC001_AccountRegisterTest:19 - ****starting TC001_AccountRegisterTest***
+2026-02-15 18:33:52 INFO  TC001_AccountRegisterTest:23 - clicked myaccount
+2026-02-15 18:33:52 INFO  TC001_AccountRegisterTest:25 - clicked register
+2026-02-15 18:33:52 INFO  TC001_AccountRegisterTest:30 - providing customer details
+2026-02-15 18:33:55 INFO  TC001_AccountRegisterTest:44 - verfing expected message
+2026-02-15 18:33:58 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-02-15 18:34:00 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
