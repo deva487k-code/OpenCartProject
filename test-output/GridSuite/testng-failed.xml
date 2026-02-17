@@ -4,17 +4,24 @@
   <listeners>
     <listener class-name="utilities.ExtentReportManager"/>
   </listeners>
-  <test thread-count="5" name="LinusTest(failed)">
-    <parameter name="os" value="Linux"/>
+  <test thread-count="5" name="griddockertest3(failed)">
+    <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
       <class name="testCases.TC001_AccountRegisterTest">
         <methods>
-          <include name="teardown"/>
           <include name="verifyAccReg"/>
+          <include name="tearDown"/>
           <include name="setup"/>
         </methods>
       </class> <!-- testCases.TC001_AccountRegisterTest -->
+      <class name="testCases.TC002_LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verify_login"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.TC002_LoginTest -->
     </classes>
-  </test> <!-- LinusTest(failed) -->
+  </test> <!-- griddockertest3(failed) -->
 </suite> <!-- Failed suite [GridSuite] -->

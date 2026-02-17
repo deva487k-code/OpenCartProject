@@ -9,48 +9,43 @@ import pageObjects.HomePage;
 import testBase.BaseClass;
 
 public class TC001_AccountRegisterTest extends BaseClass {
-	
-	
-	
-    @Test
-    public void verifyAccReg() throws InterruptedException {
 
-        try {
-            logger.info("****starting TC001_AccountRegisterTest***");
+	@Test
+	public void verifyAccReg() throws InterruptedException {
 
-            HomePage hp = new HomePage(driver);
-            hp.clickMyaccount();
-            logger.info("clicked myaccount");
-            hp.clickRegister();
-            logger.info("clicked register");
+		try {
+			logger.info("****starting TC001_AccountRegisterTest***");
 
-            
-            
-            AccountRegPage regpage = new AccountRegPage(driver);
-            logger.info("providing customer details");
-            	regpage.setFirstName(randomString().toUpperCase());
-            //regpage.setFisrtName(randomString().toUpperCase());
-            regpage.setLastName(randomString().toUpperCase());
-            regpage.setEmail(randomString() + "@gmail.com");
-            regpage.setTelephone(randomNumber());
+			HomePage hp = new HomePage(driver);
+			hp.clickMyaccount();
+			logger.info("clicked myaccount");
+			hp.clickRegister();
+			logger.info("clicked register");
 
-            String pwwn = randomPassword();
-            regpage.setPassword(pwwn);
-            regpage.setConfirmpassword(pwwn);
+			AccountRegPage regpage = new AccountRegPage(driver);
+			logger.info("providing customer details");
+			regpage.setFirstName(randomString().toUpperCase());
+			// regpage.setFisrtName(randomString().toUpperCase());
+			regpage.setLastName(randomString().toUpperCase());
+			regpage.setEmail(randomString() + "@gmail.com");
+			regpage.setTelephone(randomNumber());
 
-            regpage.setPolicy();
-            regpage.clickContinu();
+			String pwwn = randomString();
+			regpage.setPassword(pwwn);
+			regpage.setConfirmpassword(pwwn);
 
-            logger.info("verfing expected message");
-            String confmsg = regpage.getConfirmationMSG();
+			regpage.setPolicy();
+			regpage.clickContinu();
 
-            Assert.assertEquals(confmsg, "Your Account Has Been Created!");
+			logger.info("verfing expected message");
+			String confmsg = regpage.getConfirmationMSG();
 
-        } catch (Exception e) {
-            logger.error("test failed", e);
-            logger.debug("Debug logs");
-            Assert.fail();
-        }
-    }
+			Assert.assertEquals(confmsg, "Your Account Has Been Created!");
+
+		} catch (Exception e) {
+			logger.error("test failed", e);
+			logger.debug("Debug logs");
+			Assert.fail();
+		}
+	}
 }
-

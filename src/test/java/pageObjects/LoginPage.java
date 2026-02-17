@@ -19,7 +19,6 @@ public class LoginPage extends BasePage {
 	@FindBy(xpath = "//input[@value='Login']")
 	WebElement btnLogin;
 
-
 	public void setEmail(String email) {
 		txtEmailAddress.sendKeys(email);
 	}
@@ -32,7 +31,4 @@ public class LoginPage extends BasePage {
 		btnLogin.click();
 	}
 
-	
-	
-	
 }

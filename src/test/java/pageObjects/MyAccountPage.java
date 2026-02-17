@@ -4,7 +4,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 
-public class MyAccountPage extends BasePage{
+public class MyAccountPage extends BasePage {
 
 	public MyAccountPage(WebDriver driver) {
 		super(driver);
@@ -12,32 +12,33 @@ public class MyAccountPage extends BasePage{
 
 	@FindBy(xpath = "//h2[text()='My Account']") // MyAccount Page heading
 	WebElement msgHeading;
-	
-	
-	@FindBy(xpath = "//div[@class='list-group']//a[text()='Logout']")   //added in step6
+
+	@FindBy(xpath = "//div[@class='list-group']//a[text()='Logout']") // added in step6
 	WebElement lnkLogout;
-	
-	
-	public boolean isMyAccountPageExists()
-	{
-		try
-		{
-		return (msgHeading.isDisplayed());
-		}
-		catch(Exception e)
-		{
+
+	@FindBy(xpath = "//input[@placeholder='Search']")
+	WebElement searchbox;
+	@FindBy(xpath = "//button[@class='btn btn-default btn-lg']")
+	WebElement searchclk;
+
+	public boolean isMyAccountPageExists() {
+		try {
+			return (msgHeading.isDisplayed());
+		} catch (Exception e) {
 			return false;
 		}
 	}
-	
-	public void clickLogout()
-	{
+
+	public void clickLogout() {
 		lnkLogout.click();
 	}
-	
-	
-	
-	
-	
-	
+
+	public void searchtxt(String search) {
+		searchbox.sendKeys(search);
+	}
+
+	public void searchBTNClick() {
+		searchclk.click();
+	}
+
 }

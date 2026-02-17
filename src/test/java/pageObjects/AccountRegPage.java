@@ -63,30 +63,30 @@ public class AccountRegPage extends BasePage {
 	}
 
 	public void clickContinu() {
-		//sol1 
+		// sol1
 		btnContine.click();
-		
-		//sol2 
-		//btnContine.submit();
-		
-		//sol3
-		//Actions act=new Actions(driver);
-		//act.moveToElement(btnContine).click().perform();
-					
-		//sol4
-		//JavascriptExecutor js=(JavascriptExecutor)driver;
-		//js.executeScript("arguments[0].click();", btnContine);
-		
-		//Sol 5
-		//btnContine.sendKeys(Keys.RETURN);
-		
-		//Sol6  
-		//WebDriverWait mywait = new WebDriverWait(driver, Duration.ofSeconds(10));
-		//mywait.until(ExpectedConditions.elementToBeClickable(btnContine)).click();
+
+		// sol2
+		// btnContine.submit();
+
+		// sol3
+		// Actions act=new Actions(driver);
+		// act.moveToElement(btnContine).click().perform();
+
+		// sol4
+		// JavascriptExecutor js=(JavascriptExecutor)driver;
+		// js.executeScript("arguments[0].click();", btnContine);
+
+		// Sol 5
+		// btnContine.sendKeys(Keys.RETURN);
+
+		// Sol6
+		// WebDriverWait mywait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		// mywait.until(ExpectedConditions.elementToBeClickable(btnContine)).click();
 
 	}
 
-	public String getConfirmationMSG()  {
+	public String getConfirmationMSG() {
 
 		String msg = msgConfirmation.getText();
 
@@ -97,6 +97,5 @@ public class AccountRegPage extends BasePage {
 		}
 
 	}
-
 
 }
